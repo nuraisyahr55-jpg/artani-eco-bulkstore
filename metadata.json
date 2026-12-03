@@ -1,0 +1,6 @@
+{
+  "name": "Artani Eco Bulkstore",
+  "description": "Artani Eco Bulkstore: Artisanal botanical teas, tisanes, and dehydrated fruits in Makassar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
