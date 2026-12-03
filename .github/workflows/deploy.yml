@@ -21,6 +21,11 @@ jobs:
       - run: npm run build
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Copy assets and fix image paths
+        run: |
+          mkdir -p dist/src
+          cp -r src/assets dist/src/
+          find dist -type f \( -name "*.js" -o -name "*.css" -o -name "*.html" \) -exec sed -i -E 's|([^.a-zA-Z0-9_-])/src/assets/|\1/artani-eco-bulkstore/src/assets/|g' {} +
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
