@@ -31,40 +31,18 @@ export default function App() {
   const [selectedCategory, setSelectedCategory] = useState<ProductCategory | 'all'>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
 
-  // Cart State (initialize with 1 default item so cart is ready to inspect, or load from localStorage)
-  const [cartItems, setCartItems] = useState<CartItem[]>(() => {
-    try {
-      const saved = localStorage.getItem('artani_cart');
-      if (saved) {
-        const parsed: CartItem[] = JSON.parse(saved);
-        return parsed.map((item) => {
-          const freshProduct = PRODUCTS_DATA.find((p) => p.id === item.selectedSku || p.id === item.product.id);
-          return freshProduct ? { ...item, product: freshProduct } : item;
-        });
-      }
-    } catch (e) {
-      // ignore
-    }
-    // Seed default item: TSN-ROS-015 (Pink Rosebud 15 g)
-    return [
-      {
-        product: defaultProduct,
-        quantity: 1,
-        selectedWeightGrams: 15,
-        selectedSku: 'TSN-ROS-015',
-        unitPrice: 22000,
-      },
-    ];
-  });
+  // Cart State: always starts empty (0 items) on every load or refresh
+  const [cartItems, setCartItems] = useState<CartItem[]>([]);
 
-  // Save cart to localStorage
+  // Clear any legacy persisted cart data so refreshes always start at 0
   useEffect(() => {
     try {
-      localStorage.setItem('artani_cart', JSON.stringify(cartItems));
+      localStorage.removeItem('artani_cart');
+      sessionStorage.removeItem('artani_cart');
     } catch (e) {
       // ignore
     }
-  }, [cartItems]);
+  }, []);
 
   // Modals state
   const [isPolicyOpen, setIsPolicyOpen] = useState(false);
