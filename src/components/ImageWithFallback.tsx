@@ -9,7 +9,7 @@ export const ImageWithFallback: React.FC<ImageWithFallbackProps> = ({
   src,
   alt,
   className = '',
-  fallbackSrc = '/src/assets/images/category_tisane_flowers_1794039354124.jpg',
+  fallbackSrc = './assets/images/category_tisane_flowers_1794039354124.jpg',
   fallbackText,
   ...props
 }) => {

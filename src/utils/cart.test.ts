@@ -22,7 +22,7 @@ const mockProductA: Product = {
   weightLabel: '15 g',
   price: 22000,
   formattedPrice: 'Rp22.000',
-  image: '/src/assets/images/category_tisane_flowers_1794039354124.jpg',
+  image: './assets/images/category_tisane_flowers_1794039354124.jpg',
   description: 'Organic whole dried rosebuds.',
   tastingNotes: ['Delicate floral', 'Sweet aroma'],
   ingredients: ['100% Dried Pink Rosebud'],
@@ -40,7 +40,7 @@ const mockProductB: Product = {
   weightLabel: '30 g',
   price: 40000,
   formattedPrice: 'Rp40.000',
-  image: '/src/assets/images/category_tisane_flowers_1794039354124.jpg',
+  image: './assets/images/category_tisane_flowers_1794039354124.jpg',
   description: 'Organic whole dried rosebuds.',
   tastingNotes: ['Delicate floral', 'Sweet aroma'],
   ingredients: ['100% Dried Pink Rosebud'],
@@ -171,7 +171,7 @@ test('PRODUCTS_DATA has 14 SKUs with strict botanical image accuracy and signatu
   assert.equal(rose30?.image, PINK_ROSEBUDS_IMAGE);
   assert.equal(lemongrass?.image, LEMONGRASS_STALKS_IMAGE);
   assert.equal(lavender?.image, LAVENDER_BUDS_IMAGE);
-  assert.ok(QRIS_BARCODE_IMAGE.includes('qris_payment_barcode'));
+  assert.ok(QRIS_BARCODE_IMAGE.includes('qris_makassar_barcode'));
 
   assert.equal(calmingNight?.ingredientThumbnails?.length, 3);
   assert.equal(citrusGlow?.ingredientThumbnails?.length, 3);

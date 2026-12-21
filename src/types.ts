@@ -43,7 +43,7 @@ export interface CartItem {
   unitPrice: number;
 }
 
-export type ViewType = 'home' | 'shop' | 'product-detail' | 'cart' | 'checkout' | 'about';
+export type ViewType = 'home' | 'shop' | 'product-detail' | 'cart' | 'checkout' | 'about' | 'promo';
 
 export interface CheckoutForm {
   fullName: string;

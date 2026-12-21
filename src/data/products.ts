@@ -1,18 +1,21 @@
 import { Product } from '../types';
 
-export const HERO_IMAGE = '/src/assets/images/hero_botanical_ritual_1794039353733.jpg';
-export const CATEGORY_TISANE_IMAGE = '/src/assets/images/category_tisane_flowers_1794039354124.jpg';
-export const CATEGORY_TEA_IMAGE = '/src/assets/images/category_tea_blends_1794039354851.jpg';
-export const CATEGORY_FRUITS_IMAGE = '/src/assets/images/category_dried_fruits_1794039356072.jpg';
-export const EDITORIAL_BLEND_IMAGE = '/src/assets/images/editorial_signature_blends_1794039355212.jpg';
+export const HERO_IMAGE = './assets/images/hero_botanical_ritual_1794039353733.jpg';
+export const CATEGORY_TISANE_IMAGE = './assets/images/category_tisane_flowers_1794039354124.jpg';
+export const CATEGORY_TEA_IMAGE = './assets/images/category_tea_blends_1794039354851.jpg';
+export const CATEGORY_FRUITS_IMAGE = './assets/images/category_dried_fruits_1794039356072.jpg';
+export const EDITORIAL_BLEND_IMAGE = './assets/images/editorial_signature_blends_1794039355212.jpg';
 
-// Newly generated strict botanical macro images
-export const PINK_ROSEBUDS_IMAGE = '/src/assets/images/pink_rosebuds_macro_1794040622315.jpg';
-export const LEMONGRASS_STALKS_IMAGE = '/src/assets/images/dried_lemongrass_stalks_1794040623744.jpg';
-export const LAVENDER_BUDS_IMAGE = '/src/assets/images/dried_lavender_buds_1794040624746.jpg';
-export const BUTTERFLY_PEA_IMAGE = '/src/assets/images/butterfly_pea_telang_1794040626418.jpg';
-export const MARIGOLD_CHAMOMILE_IMAGE = '/src/assets/images/dried_marigold_chamomile_1794040628022.jpg';
-export const QRIS_BARCODE_IMAGE = '/src/assets/images/qris_payment_barcode_1794040629318.jpg';
+// Strict botanical macro images
+export const PINK_ROSEBUDS_IMAGE = './assets/images/pink_rosebuds_macro_1794040622315.jpg';
+export const LEMONGRASS_STALKS_IMAGE = './assets/images/chopped_dried_lemongrass_1797849318035.jpg';
+export const LAVENDER_BUDS_IMAGE = './assets/images/dried_lavender_buds_1794040624746.jpg';
+export const BUTTERFLY_PEA_IMAGE = './assets/images/butterfly_pea_telang_1794040626418.jpg';
+export const MARIGOLD_CHAMOMILE_IMAGE = './assets/images/dried_marigold_chamomile_1794040628022.jpg';
+export const BLACK_TEA_IMAGE = './assets/images/crushed_black_tea_leaves_1797849319911.jpg';
+export const DEHYDRATED_LEMON_IMAGE = './assets/images/pure_yellow_lemon_slices_1797849320853.jpg';
+export const CITRUS_GLOW_TEA_IMAGE = './assets/images/citrus_glow_brewed_tea_1797849321143.jpg';
+export const QRIS_BARCODE_IMAGE = './assets/images/qris_makassar_barcode_1797848573249.jpg';
 
 export const PRODUCTS_DATA: Product[] = [
   // 1 & 2: Tisane Bunga Telang (15g & 30g)
@@ -193,7 +196,7 @@ export const PRODUCTS_DATA: Product[] = [
     weightLabel: '50 g',
     price: 25000,
     formattedPrice: 'Rp25.000',
-    image: CATEGORY_TEA_IMAGE,
+    image: BLACK_TEA_IMAGE,
     description: 'Teh hitam daun utuh (orthodox grade) dengan profil rasa malt pekat dan aroma kayu manis alami. Sangat cocok dinikmati murni maupun dengan perasan lemon.',
     tastingNotes: ['Robust malty', 'Dark honey aroma', 'Rich lingering aftertaste'],
     ingredients: ['100% Daun Teh Hitam Utuh (Camellia sinensis)'],
@@ -249,7 +252,7 @@ export const PRODUCTS_DATA: Product[] = [
     weightLabel: '30 g',
     price: 35000,
     formattedPrice: 'Rp35.000',
-    image: CATEGORY_FRUITS_IMAGE,
+    image: CITRUS_GLOW_TEA_IMAGE,
     description: 'Harmoni menyegarkan antara irisan jeruk blood orange kering, batang serai aromatik, dan kelopak marigold emas. Ritual revitalisasi tubuh di pagi hari.',
     tastingNotes: ['Bright zesty citrus', 'Warm herbaceous lemongrass', 'Floral marigold glow'],
     ingredients: ['Dried Citrus', 'Lemongrass', 'Marigold Petals'],
@@ -332,7 +335,7 @@ export const PRODUCTS_DATA: Product[] = [
     weightLabel: '25 g',
     price: 22000,
     formattedPrice: 'Rp22.000',
-    image: CATEGORY_FRUITS_IMAGE,
+    image: DEHYDRATED_LEMON_IMAGE,
     description: 'Irisan lemon kuning California pilihan yang dikeringkan perlahan. Menghasilkan rasa asam segar murni dan harum citrus tajam yang menyegarkan setiap cangkir teh telang atau air hangat.',
     tastingNotes: ['Sharp zesty lemon', 'Clean tangy acidity', 'Refreshing aroma'],
     ingredients: ['100% Lemon Segar Kering Murni'],

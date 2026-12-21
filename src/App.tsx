@@ -13,6 +13,7 @@ import { ShopView } from './components/ShopView';
 import { ProductDetailView } from './components/ProductDetailView';
 import { CartCheckoutView } from './components/CartCheckoutView';
 import { AboutView } from './components/AboutView';
+import { PromoView } from './components/PromoView';
 import { Footer } from './components/Footer';
 import { PolicyModal } from './components/PolicyModal';
 import { FaqModal } from './components/FaqModal';
@@ -190,6 +191,15 @@ export default function App() {
 
         {currentView === 'about' && (
           <AboutView onExploreShop={() => handleNavigate('shop')} />
+        )}
+
+        {currentView === 'promo' && (
+          <PromoView
+            featuredProducts={signatureProducts}
+            onBackToHome={() => handleNavigate('home')}
+            onNavigateToShop={() => handleNavigateToShop()}
+            onViewProduct={handleViewProduct}
+          />
         )}
       </main>
 

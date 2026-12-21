@@ -116,6 +116,13 @@ export const Footer: React.FC<FooterProps> = ({
 
           <div className="flex items-center space-x-6">
             <button
+              onClick={() => onNavigate('promo')}
+              className="min-h-[48px] px-2 hover:text-[#D9C9AE] transition-colors cursor-pointer underline underline-offset-4 flex items-center"
+            >
+              Promo
+            </button>
+            <span aria-hidden="true" className="text-[#345343]">|</span>
+            <button
               onClick={onOpenPrivacyPolicy}
               className="min-h-[48px] px-2 hover:text-[#D9C9AE] transition-colors cursor-pointer underline underline-offset-4 flex items-center"
             >
